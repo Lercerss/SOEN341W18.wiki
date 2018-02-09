@@ -39,11 +39,12 @@ Due next day for all
 
 ## Tasks assigned to specific people:
 Already assigned from last meeting
-Welcome page, Posting Questions and Login/Registration: Done
 
-Lucas, Joo-Yeon : Answers page
-Riya, Patrick: Voting
-Will, Brinda: Validation
-Lucas, Peter: Choosing best answer
-Peter, Duy-Khoi: Commenting
-Will: Questions display page
+* Welcome page, Posting Questions and Login/Registration: Done
+
+* Lucas, Joo-Yeon : Answers page
+* Riya, Patrick: Voting
+* Will, Brinda: Validation
+* Lucas, Peter: Choosing best answer
+* Peter, Duy-Khoi: Commenting
+* Will: Questions display page
