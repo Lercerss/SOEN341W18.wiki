@@ -17,8 +17,6 @@ Due next day for all
 
 # **Issues Discussed**
 
-![](https://files.slack.com/files-tmb/T8S61QFHT-F96PP5K34-6bceaedb49/20180209_114310_1024.jpg)
-
 1. Issue #35
 *  Models
 *  Post
@@ -36,6 +34,9 @@ Due next day for all
 * Must open pull request for review and merge.
 
 4. All .`css` to be uniform
+
+https://files.slack.com/files-tmb/T8S61QFHT-F96PP5K34-6bceaedb49/20180209_114310_1024.jpg
+*Schematic sent on slack.
 
 ## Tasks assigned to specific people:
 Already assigned from last meeting
