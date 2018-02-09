@@ -2,13 +2,13 @@ Welcome to the SOEN341W18 SA3 Wiki!
 
 
 ## Team Members
-|Student ID|Member Name|
-|------------|-------------|
-|  | Lucas Turpin |
-|  | Riya Dutta |
-|  | Patrick Vacca |
-|  | Peter Irshad |
-|  | Brinda Mailvaganam |
-|  | Liran An |
-|  | Joo Yeon Lee |
-| 40026393 | Duy-Khoi Le |
+|Student ID|Member Name| Github ID |
+|------------|-------------|-------------|
+| 40029907 | Lucas Turpin | Lercerss |
+|  | Riya Dutta | riyagit |
+|  | Patrick Vacca | |
+| 40029852 | Peter Irshad | Belize22 |
+| 40029586 | Brinda Mailvaganam | 13rinda |
+| 40071233 | Liran An | jetcanfly |
+| 25612950 | Joo Yeon Lee | niiita |
+| 40026393 | Duy-Khoi Le | alvyn279 |
