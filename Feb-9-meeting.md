@@ -1,9 +1,9 @@
 **Date:** Feb 9, 2018
-**location:** LB 451
+**Location:** LB 451
 
-**time:** 10am -12pm
+**Time:** 10am -12pm
 
-**attendees:**
+## **attendees:**
 Lucas Turpin	
 Riya Dutta	
 Patrick Vacca	
@@ -15,7 +15,7 @@ Duy-Khoi Le
 
 Due next day for all
 
-**Issues Discussed**
+# **Issues Discussed**
 
 ![](https://files.slack.com/files-tmb/T8S61QFHT-F96PP5K34-6bceaedb49/20180209_114310_1024.jpg)
 
@@ -37,12 +37,13 @@ Due next day for all
 
 4. All .`css` to be uniform
 
-Tasks assigned to specific people:
+## Tasks assigned to specific people:
 Already assigned from last meeting
 Welcome page, Posting Questions and Login/Registration: Done
 
-Lucas, Joo Yeon : Answers page
+Lucas, Joo-Yeon : Answers page
 Riya, Patrick: Voting
 Will, Brinda: Validation
 Lucas, Peter: Choosing best answer
-
+Peter, Duy-Khoi: Commenting
+Will: Questions display page
