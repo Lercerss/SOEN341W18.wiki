@@ -6,17 +6,18 @@ Grading Scheme:
 
 # Date: 19 Feburary
 
-**location:** Library
+**location:** Library LB-4
 
-**time:** 12pm
+**time:** 12pm - 3pm
 
-**attendees:** Riya, Alvyn, Brinda, Hanna, Peter
+**attendees:** Riya, Alvyn (Duy-Khoi), Brinda, Hanna, Peter
   1. Due next *day* for all
         - Issues for sprint 3-1 and sprint 3-2
   
   **issue proposed**
-  1. points discussed
+  1. Starting user profile
   
   **issue discussed**
-  1. points discussed
+  1. Logic of editing questions
+  1. Data handling and requests in `views.py` for editing page
   
