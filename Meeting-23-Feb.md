@@ -24,5 +24,6 @@ Grading Scheme:
   1. Travis CI. what it does
   
   **Tasks assigned to specific people**
-  1. Hanna: user profile picture and post history
+  1. Hanna: #68 User profile picture and post history
   2. Peter: Adding comments, Ordering answers
+  3. Brinda: #32 User profile implementation and the other issue idk which is linking all buttons
