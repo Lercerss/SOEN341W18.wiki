@@ -24,4 +24,4 @@ Grading Scheme:
   1. Travis CI. what it does
   
   **Tasks assigned to specific people**
-  1. 
+  1. Hanna: user profile picture and post history
