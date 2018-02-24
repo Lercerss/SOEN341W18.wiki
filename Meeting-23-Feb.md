@@ -27,4 +27,4 @@ Grading Scheme:
   1. Hanna: #68 User profile picture and post history
   2. Peter: Adding comments, Ordering answers
   3. Brinda: #32 User profile implementation and the other issue idk which is linking all buttons
-  4. Duy-Khoi: #63, #34 
+  4. Duy-Khoi: Implement markdown on all posts, Refactor project settings 
