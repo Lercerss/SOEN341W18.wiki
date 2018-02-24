@@ -8,7 +8,7 @@ Grading Scheme:
 
 **location:** B 110 Grey NUns
 
-**time:** 11am
+**time:** 10am-2pm
 
 **attendees:** ALL
   1. Due next *day* for all
@@ -27,3 +27,4 @@ Grading Scheme:
   1. Hanna: #68 User profile picture and post history
   2. Peter: Adding comments, Ordering answers
   3. Brinda: #32 User profile implementation and the other issue idk which is linking all buttons
+  4. Duy-Khoi: #63, #34 
