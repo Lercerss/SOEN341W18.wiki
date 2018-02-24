@@ -25,3 +25,4 @@ Grading Scheme:
   
   **Tasks assigned to specific people**
   1. Hanna: user profile picture and post history
+  2. Peter: Adding comments, Ordering answers
