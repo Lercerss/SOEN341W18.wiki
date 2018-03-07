@@ -1,6 +1,6 @@
 Grading scheme: https://docs.google.com/spreadsheets/d/1VZL2SkR9yieknd4OiaGlMQmzi2cSocBDkAqTIugAPjs/edit#gid=0
 
-# Date: March 3, 2018
+# Date: March 2, 2018
 
 **location: B-110**
 
