@@ -26,3 +26,12 @@ Grading Scheme: https://docs.google.com/spreadsheets/d/1_y8pJ8kAYyGZDLZPkFCgcJaQ
   1. New(more detailed) architecture diagram
   1. DO HOT ISSUES
  
+  **Tasks Assigned**
+  1. Brinda: #93
+  1. Lucas: #84
+  1. Riya: #43
+  1. Alvyn: #82
+  1. Hanna: #68 & #87
+  1. Will: #71
+  1. Patrick: #93
+  1. Peter: #19
