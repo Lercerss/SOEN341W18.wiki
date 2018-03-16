@@ -15,6 +15,7 @@ Grading Scheme: https://docs.google.com/spreadsheets/d/1_y8pJ8kAYyGZDLZPkFCgcJaQ
        
   **issue proposed**
   1. Making the coding style same across the whole project.
+  1. Reassigning some milestones of less important issues.
   
   **issue discussed**
   1. bug fixes
