@@ -6,9 +6,7 @@
 
 **attendees: ALL**
   1. Due next *sprint 3-2* for all
-        - thing due
-        - thing due
-        - thing due
+        - Aprint 3
   
   **issue proposed**
   1. Should a user be allowed to modify completely the question
