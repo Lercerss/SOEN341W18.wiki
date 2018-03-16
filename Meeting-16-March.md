@@ -8,9 +8,9 @@ Grading Scheme: https://docs.google.com/spreadsheets/d/1_y8pJ8kAYyGZDLZPkFCgcJaQ
 
 **location:** lb 518
 
-**time:** 11am
+**time:** 11am - 12:30pm
 
-**attendees:**
+**attendees:** ALL
   1. Due next *wednesday* for all
         - SPRINT 4       
   
