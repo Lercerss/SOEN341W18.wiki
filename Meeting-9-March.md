@@ -15,7 +15,6 @@ Grading Scheme:
         - Sprint 4
   
   **issue proposed**
-  1. points discussed
   1. Refactor style
 
   **issue discussed**
