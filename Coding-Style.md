@@ -12,3 +12,6 @@ Comments that do not need to reach the client-side must use Django Template's co
 
 ## JavaScript
 JavaScript files follow guidelines set out in the [W3Schools JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp).
+
+## CSS
+CSS files follow guidelines set out in Section 4 of the [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html#CSS). 
