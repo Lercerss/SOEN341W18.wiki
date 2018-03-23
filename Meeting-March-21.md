@@ -10,7 +10,7 @@ Grading Scheme: https://docs.google.com/spreadsheets/d/1_y8pJ8kAYyGZDLZPkFCgcJaQ
 
 **time:** 10am
 
-**attendees:** Riya, Lucas, Peter, Hanna
+**attendees:** Riya, Lucas, Peter, Hanna, Brinda
   1. Due next *day* for all
         - Final Sprint: SPRINT 4 DUE
   
