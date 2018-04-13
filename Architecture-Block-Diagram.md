@@ -1,5 +1,5 @@
 # Model Architecture
-![SOEN 341 SA3 Software Architecture](blob:https://imgur.com/1d8ce152-dd9b-4bff-93d7-583c4182eaea)
+![SOEN 341 SA3 Software Architecture](https://i.imgur.com/W7mP4TL.jpg)
 
 # Software Architecture
 ![SOEN 341 SA3 Software Architecture](https://i.imgur.com/bGSH8FE.png)
